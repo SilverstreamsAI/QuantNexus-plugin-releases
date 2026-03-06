@@ -1,0 +1,1 @@
+# QuantNexus Plugin Releases\n\nDistribution artifacts for QuantNexus marketplace plugins.\n\nThis repository contains only compiled plugin zip files - no source code.\nSource code is maintained in private repositories.
